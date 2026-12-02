@@ -1,14 +1,14 @@
-# Goal-Pangyo-2026
-개발자 성장기
-# 🚀 2026 판교행 백엔드 로드맵
+Java 학습 기록
+Java 기초를 공부하며 직접 작성한 예제 코드를 주제별로 정리한 저장소입니다.
 
-### 🏆 Milestone
-- [x] **2026.02.8 정보처리기사 필기 합격** (독학 66점 🎯)
-- [ ] 2026.03.07 SQLD 자격증 시험
-- [ ] 2026.04.18 정보처리기사 실기 시험
-- [ ] 2026.06.01 날씨비서 V2 개인 프로젝트 완료
-- [ ] 2026.07.15 판교 강소기업/스타트업 지원 시작
-
-### 📝 Records
-- [정처기 필기 합격 후기 보러가기](https://velog.io/@sangsangimagine/2026-%EC%A0%95%EB%B3%B4%EC%B2%98%EB%A6%AC%EA%B8%B0%EC%82%AC-%ED%95%84%EA%B8%B0-1%ED%9A%8C-%ED%95%A9%EA%B2%A9%ED%9B%84%EA%B8%B0)
-- 학원 수업 및 트러블슈팅 TIL 기록 중
+📚 Java 기초
+주제	내용	코드
+메서드	반환형 유무, static	methodex.java
+배열	배열 선언/초기화 3가지 방식	arrangement3type.java
+상속	상속 기본 예제	sangsok.java
+생성자	super() / this() 연습	superthis.java
+형변환	기본형/참조형 형변환	hyung.java
+다형성	다형성, 매개변수의 다형성	Poly.java
+예외 처리	try-catch	exception.java
+인터페이스	인터페이스 선언과 구현	interfaceex1.java
+내부 무명 클래스	익명 클래스	nonameclass.java
